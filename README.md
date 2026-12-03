@@ -2,11 +2,11 @@
 
 **Master of AI @ RMIT University, Melbourne** — I build machine learning, deep learning, NLP and reinforcement learning systems end to end, from raw data to tested, working applications.
 
-📄 Published researcher · 💼 Open to AI/ML roles, available now
+📄 Published researcher 
 
 📫 [LinkedIn](https://www.linkedin.com/in/omer-fauzan/) · omerfauzan407@gmail.com · Melbourne, Australia
 
-> ℹ️ Most of my recent work is university coursework, kept private under RMIT's academic integrity policy. Happy to walk through any of it in an interview.
+> ℹ️ Most of my recent work is university coursework, kept private under RMIT's academic integrity policy.
 
 ---
 
